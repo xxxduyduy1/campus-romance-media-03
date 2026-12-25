@@ -1,0 +1,12 @@
+{
+  "schema": "campus-stage-manifest-v1",
+  "updated": "2026-12-25",
+  "expressions": [
+    "smile",
+    "shy",
+    "surprise",
+    "angry",
+    "sad"
+  ],
+  "chars": {}
+}
